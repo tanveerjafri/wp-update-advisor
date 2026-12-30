@@ -1,0 +1,17 @@
+.wpua-card { background: #fff; border: 1px solid #dcdcde; border-radius: 6px; padding: 14px 18px; margin: 14px 0; max-width: 960px; }
+.wpua-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.wpua-head h2 { margin: 0; font-size: 16px; }
+.wpua-versions { color: #50575e; font-family: monospace; }
+.wpua-badge { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 12px; font-weight: 600; margin-right: 6px; }
+.wpua-low { background: #edfaef; color: #00701a; }
+.wpua-medium { background: #fcf9e8; color: #8a6100; }
+.wpua-high { background: #fcf0f1; color: #b32d2e; }
+.wpua-unknown { background: #f0f0f1; color: #50575e; }
+.wpua-security { background: #f0f6fc; color: #0a4b78; }
+.wpua-muted { color: #8c8f94; }
+.wpua-label { font-weight: 600; margin: 10px 0 2px; }
+.wpua-reasons, .wpua-highlights { margin: 6px 0 0 18px; list-style: disc; }
+.wpua-ai-done { border-left: 3px solid #2271b1; padding-left: 12px; margin-top: 10px; }
+.wpua-error { color: #b32d2e; }
+.wpua-card pre { white-space: pre-wrap; background: #f6f7f7; padding: 8px; }
+.wpua-intro .button { margin-left: 6px; }
