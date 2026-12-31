@@ -4,7 +4,7 @@ Tags: updates, changelog, plugin updates, security, maintenance
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -28,6 +28,9 @@ This plugin connects to the Anthropic API only when you add an API key and press
 3. Open Dashboard > Update Advisor.
 
 == Changelog ==
+
+= 1.0.1 =
+* Fewer false alarms: changelog lines that describe a fix, such as "Fix: show the minimum PHP version notice", or tidy-ups like "Remove development configuration files" no longer count as breaking changes. Real removals, renames and new minimum versions still do.
 
 = 1.0.0 =
 * First release.
